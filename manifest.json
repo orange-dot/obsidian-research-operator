@@ -1,0 +1,10 @@
+{
+	"id": "research-operator",
+	"name": "Research Operator",
+	"version": "0.2.0",
+	"minAppVersion": "1.5.0",
+	"description": "Run and track local research jobs and experiment notes from Obsidian.",
+	"author": "Bojan Janjatovic",
+	"authorUrl": "https://github.com/orange-dot",
+	"isDesktopOnly": true
+}

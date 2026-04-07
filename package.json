@@ -1,0 +1,29 @@
+{
+	"name": "research-operator",
+	"version": "0.2.0",
+	"description": "Local-first experiment runner and note-backed research tracker for Obsidian.",
+	"author": "Bojan Janjatovic",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+	},
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin",
+		"research",
+		"experiments",
+		"local-first"
+	],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^16.11.6",
+		"esbuild": "0.25.5",
+		"tslib": "2.4.0",
+		"typescript": "^5.8.3"
+	},
+	"dependencies": {
+		"obsidian": "latest"
+	}
+}

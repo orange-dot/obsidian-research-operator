@@ -1,0 +1,64 @@
+.research-operator-view {
+	padding: 0.9rem;
+	overflow-y: auto;
+}
+
+.research-operator-view h2,
+.research-operator-view h3,
+.research-operator-view h4,
+.research-operator-view p {
+	margin: 0;
+}
+
+.research-operator-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.65rem;
+	padding: 0.95rem;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 12px;
+	background: var(--background-secondary);
+	margin-bottom: 0.9rem;
+}
+
+.research-operator-card ul {
+	margin: 0;
+	padding-left: 1.1rem;
+}
+
+.research-operator-card li + li {
+	margin-top: 0.2rem;
+}
+
+.research-operator-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.research-operator-meta {
+	color: var(--text-muted);
+	font-size: 0.9rem;
+}
+
+.research-operator-status {
+	display: inline-flex;
+	width: fit-content;
+	padding: 0.25rem 0.55rem;
+	border-radius: 999px;
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	font-size: 0.85rem;
+	font-weight: 600;
+}
+
+.research-operator-log {
+	padding: 0.75rem 0.85rem;
+	border-radius: 10px;
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	font-family: var(--font-monospace);
+	font-size: 0.82rem;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
